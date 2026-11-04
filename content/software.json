@@ -191,6 +191,9 @@
     },
     "ebrains": {
       "link": "https://ebrains.eu/data-tools-services/tools/fairgraph"
+    },
+    "spack": {
+      "link": "https://gitlab.ebrains.eu/ri/tech-hub/platform/esd/ebrains-spack-builds/-/tree/master/packages/py-fairgraph"
     }
   },
   {
@@ -233,8 +236,8 @@
     "status": "active",
     "latest_version": "dynamic",
     "codeRepository": {
-      "primary": "https://github.com/HumanBrainProject/ebrains-validation-client",
-      "mirror": "https://gitlab.ebrains.eu/model-validation/python-client"
+      "primary": "https://gitlab.ebrains.eu/model-validation/python-client",
+      "mirror": "https://github.com/HumanBrainProject/ebrains-validation-client"
     },
     "documentation": {
       "link": "http://ebrains-validation-client.readthedocs.io/"
@@ -261,8 +264,8 @@
       "link": "https://github.com/HumanBrainProject/ebrains-storage/blob/master/doc.md"
     },
     "download": {
-      "badge": "https://badge.fury.io/py/ebrains-drive.svg",
-      "link": "https://pypi.org/project/ebrains-drive/"
+      "badge": "https://badge.fury.io/py/ebrains-storage.svg",
+      "link": "https://pypi.org/project/ebrains-storage/"
     },
     "ci": [
       {
@@ -270,7 +273,7 @@
         "link": "https://github.com/HumanBrainProject/ebrains-storage/actions"
       },
       {
-        "badge": "https://gitlab.ebrains.eu/data-services/ebrains-storage/badges/master/pipeline.svg",
+        "badge": "https://gitlab.ebrains.eu/data-services/ebrains-storage/badges/main/pipeline.svg",
         "link": "https://gitlab.ebrains.eu/data-services/ebrains-storage/-/pipelines"
       }
     ],
@@ -332,7 +335,7 @@
     "status": "active",
     "latest_version": "dynamic",
     "codeRepository": {
-      "primary": "https://github.com/cerebunit/cerebunit"
+      "primary": "https://github.com/cerebunit/cerebtests"
     },
     "documentation": {
       "link": "https://cerebunit.readthedocs.io/"
@@ -470,7 +473,7 @@
     "summary": "A collection of reusable CWL tool and workflow definitions for running neuroscience analysis pipelines on EBRAINS infrastructure.",
     "description": "The EBRAINS Workflow Library (EWL) provides a collection of reusable `Common Workflow Language (CWL) <https://www.commonwl.org/>`_ descriptions wrapping individual EBRAINS tools and services, allowing them to be composed into larger analysis pipelines that are portable across local, cloud, and HPC computing environments.\n\nEach component wraps a command-line tool or REST API call with a CWL document that declares its inputs, outputs, and resource requirements. Input and output data can be loaded from and written back to the EBRAINS Knowledge Graph using openMINDS-compliant metadata, enabling sharing and reproducibility. The repository supports the broader EBRAINS goal of making scientific workflows FAIR (Findable, Accessible, Interoperable, Reusable) by providing well-described, version-controlled building blocks that can be assembled by individual research groups for their own simulation and analysis needs.",
     "status": "active",
-    "latest_version": "v0.1",
+    "latest_version": "release-2026.10.06",
     "codeRepository": {
       "primary": "https://gitlab.ebrains.eu/workflows/components"
     },
