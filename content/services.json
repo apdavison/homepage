@@ -31,6 +31,7 @@
         "monitoring": {
           "resources": "https://grafana.ebrains.eu/dashboards/f/f4257354-3548-47de-a703-d5db2e6350e3/live-papers",
           "users": "https://stats.humanbrainproject.eu/index.php?module=CoreHome&action=index&date=yesterday&period=day&idSite=18",
+          "matomoSiteId": 18,
           "status": "https://status.ebrains.eu"
         },
         "deploymentProtocol": "https://gitlab.ebrains.eu/cnrs-neuroinformatics/ebrains-components/-/tree/helm/live-papers/app"
@@ -58,6 +59,7 @@
         "monitoring": {
           "resources": "https://grafana.ebrains.eu/dashboards/f/f4257354-3548-47de-a703-d5db2e6350e3/live-papers",
           "users": "https://stats.humanbrainproject.eu/index.php?module=CoreHome&action=index&date=yesterday&period=day&idSite=18",
+          "matomoSiteId": 18,
           "status": "https://status.ebrains.eu"
         },
         "deploymentProtocol": "https://gitlab.ebrains.eu/cnrs-neuroinformatics/ebrains-components/-/tree/helm/live-papers/app"
@@ -85,6 +87,7 @@
         "monitoring": {
           "resources": "https://grafana.ebrains.eu/dashboards/f/f4257354-3548-47de-a703-d5db2e6350e3/live-papers",
           "users": null,
+          "matomoSiteId": null,
           "status": "https://status.ebrains.eu"
         },
         "deploymentProtocol": "https://gitlab.ebrains.eu/cnrs-neuroinformatics/ebrains-components/-/tree/helm/live-papers/api"
@@ -109,7 +112,8 @@
         ],
         "monitoring": {
           "resources": "https://grafana.ebrains.eu/dashboards/f/f4257354-3548-47de-a703-d5db2e6350e3/live-papers",
-          "users": "https://stats.humanbrainproject.eu/index.php?module=CoreHome&action=index&date=yesterday&period=day&idSite=18",
+          "users": null,
+          "matomoSiteId": null,
           "status": "https://status.ebrains.eu"
         },
         "deploymentProtocol": "https://gitlab.ebrains.eu/cnrs-neuroinformatics/ebrains-components/-/tree/helm/live-papers/collab-file-cloner"
@@ -147,6 +151,7 @@
         "monitoring": {
           "resources": "https://grafana.ebrains.eu/dashboards/f/a9fbd2b3-e839-4168-a1e9-47d09a76ae8a/model-validation",
           "users": null,
+          "matomoSiteId": null,
           "status": "https://status.ebrains.eu"
         },
         "deploymentProtocol": "https://gitlab.ebrains.eu/cnrs-neuroinformatics/ebrains-components/-/tree/helm/model-validation/api"
@@ -175,6 +180,7 @@
         "monitoring": {
           "resources": "https://grafana.ebrains.eu/dashboards/f/a9fbd2b3-e839-4168-a1e9-47d09a76ae8a/model-validation",
           "users": "https://stats.humanbrainproject.eu/index.php?module=CoreHome&action=index&date=yesterday&period=day&idSite=21",
+          "matomoSiteId": 21,
           "status": "https://status.ebrains.eu"
         },
         "deploymentProtocol": "https://gitlab.ebrains.eu/cnrs-neuroinformatics/ebrains-components/-/tree/helm/model-validation/app"
@@ -214,6 +220,7 @@
         "monitoring": {
           "resources": "https://grafana.ebrains.eu/dashboards/f/cc7b61c9-0ce4-4527-ad70-8b4405cf5571/neo-viewer",
           "users": null,
+          "matomoSiteId": 42,
           "status": "https://status.ebrains.eu"
         },
         "deploymentProtocol": "https://gitlab.ebrains.eu/cnrs-neuroinformatics/ebrains-components/-/tree/helm/neo-viewer"
@@ -242,6 +249,7 @@
         "monitoring": {
           "resources": "https://grafana.ebrains.eu/dashboards/f/cc7b61c9-0ce4-4527-ad70-8b4405cf5571/neo-viewer",
           "users": null,
+          "matomoSiteId": 42,
           "status": "https://status.ebrains.eu"
         },
         "deploymentProtocol": "https://gitlab.ebrains.eu/cnrs-neuroinformatics/ebrains-components/-/tree/helm/neo-viewer"
@@ -278,7 +286,8 @@
         ],
         "monitoring": {
           "resources": "https://grafana.ebrains.eu/dashboards/f/aabe7808-9d56-419b-a50d-da3a195f7881/provenance",
-          "users": null,
+          "users": "https://stats.humanbrainproject.eu/index.php?module=CoreHome&action=index&date=yesterday&period=day&idSite=43",
+          "matomoSiteId": 43,
           "status": "https://status.ebrains.eu"
         },
         "deploymentProtocol": "https://gitlab.ebrains.eu/cnrs-neuroinformatics/ebrains-components/-/tree/helm/prov/api"
@@ -305,6 +314,7 @@
         "monitoring": {
           "resources": null,
           "users": null,
+          "matomoSiteId": null,
           "status": null
         },
         "deploymentProtocol": "https://gitlab.ebrains.eu/cnrs-neuroinformatics/ebrains-components/-/tree/helm/prov/app"
@@ -348,6 +358,7 @@
         "monitoring": {
           "resources": "https://grafana.ebrains.eu/dashboards/f/b7a2de0a-e345-4ac3-9929-f946aa1328b5/neuromorphic-remote-access",
           "users": "https://stats.humanbrainproject.eu/index.php?module=CoreHome&action=index&date=yesterday&period=month&idSite=22",
+          "matomoSiteId": 22,
           "status": "https://status.ebrains.eu"
         },
         "deploymentProtocol": "https://gitlab.ebrains.eu/cnrs-neuroinformatics/ebrains-components/-/tree/helm/neuromorphic-remote-access/job-manager"
@@ -374,6 +385,7 @@
         "monitoring": {
           "resources": "https://grafana.ebrains.eu/dashboards/f/b7a2de0a-e345-4ac3-9929-f946aa1328b5/neuromorphic-remote-access",
           "users": null,
+          "matomoSiteId": null,
           "status": "https://status.ebrains.eu"
         },
         "deploymentProtocol": "https://gitlab.ebrains.eu/neuromorphic/job-queue-api/-/blob/main/api/deployment/docker-compose-template.yml"
@@ -398,6 +410,7 @@
         "monitoring": {
           "resources": null,
           "users": null,
+          "matomoSiteId": null,
           "status": null
         },
         "deploymentProtocol": "https://gitlab.ebrains.eu/cnrs-neuroinformatics/ebrains-components/-/tree/helm/neuromorphic-remote-access/demo-nmc-provider"
@@ -434,6 +447,7 @@
         "monitoring": {
           "resources": "https://grafana.ebrains.eu/dashboards/f/c3709a17-d108-4c01-94cc-7c4f810b448b/metadata-utils",
           "users": "https://stats.humanbrainproject.eu/index.php?module=CoreHome&action=index&date=yesterday&period=month&idSite=40",
+          "matomoSiteId": 40,
           "status": "https://status.ebrains.eu"
         },
         "deploymentProtocol": "https://gitlab.ebrains.eu/cnrs-neuroinformatics/ebrains-components/-/tree/helm/metadata-utils/codemeta"
@@ -460,6 +474,7 @@
         "monitoring": {
           "resources": "https://grafana.ebrains.eu/dashboards/f/c3709a17-d108-4c01-94cc-7c4f810b448b/metadata-utils",
           "users": null,
+          "matomoSiteId": null,
           "status": null
         },
         "deploymentProtocol": "https://gitlab.ebrains.eu/cnrs-neuroinformatics/ebrains-components/-/tree/helm/metadata-utils/servicemeta"
@@ -487,6 +502,7 @@
         "monitoring": {
           "resources": "https://grafana.ebrains.eu/dashboards/f/c3709a17-d108-4c01-94cc-7c4f810b448b/metadata-utils",
           "users": null,
+          "matomoSiteId": null,
           "status": null
         },
         "deploymentProtocol": "https://gitlab.ebrains.eu/cnrs-neuroinformatics/ebrains-components/-/tree/helm/metadata-utils/neural-activity-resource"
@@ -513,6 +529,7 @@
         "monitoring": {
           "resources": "https://grafana.ebrains.eu/dashboards/f/c3709a17-d108-4c01-94cc-7c4f810b448b/metadata-utils",
           "users": null,
+          "matomoSiteId": null,
           "status": null
         },
         "deploymentProtocol": "https://gitlab.ebrains.eu/cnrs-neuroinformatics/ebrains-components/-/tree/helm/metadata-utils/curation-tools"
@@ -539,6 +556,7 @@
         "monitoring": {
           "resources": "https://grafana.ebrains.eu/dashboards/f/c3709a17-d108-4c01-94cc-7c4f810b448b/metadata-utils",
           "users": null,
+          "matomoSiteId": null,
           "status": null
         },
         "deploymentProtocol": "https://gitlab.ebrains.eu/cnrs-neuroinformatics/ebrains-components/-/tree/helm/metadata-utils/fairgraph-mcp"
@@ -568,6 +586,7 @@
         "monitoring": {
           "resources": null,
           "users": null,
+          "matomoSiteId": null,
           "status": null
         },
         "deploymentProtocol": null
@@ -597,6 +616,7 @@
         "monitoring": {
           "resources": null,
           "users": null,
+          "matomoSiteId": null,
           "status": null
         },
         "deploymentProtocol": null
