@@ -39,7 +39,7 @@
           {% else %}{% if article.ENTRYTYPE == "incollection" %}
             In: <span class="publication">{{article.booktitle}}</span>, edited by {{article.editor}}; {{article.publisher}}{% if article.publisher_address %}: {{article.publisher_address}}{% endif %}{% if article.first_page %}, pp. {{article.pages}}{% endif %}.
           {% else %}
-            Ph.D. thesis, {{article.publisher}}.
+            {% if article.type %}{{article.type}}{% else %}Ph.D. thesis{% endif %}, {{article.school}}.
           {% endif %}{% endif %}
           {% if article.doi %}<a href="http://dx.doi.org/{{article.doi}}">doi:{{article.doi}}</a> {% endif %}
           <span class="note">

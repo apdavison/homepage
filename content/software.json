@@ -27,10 +27,13 @@
       "link": "https://coveralls.io/github/NeuralEnsemble/PyNN?branch=master"
     },
     "spack": {
-      "link": "https://gitlab.ebrains.eu/ri/tech-hub/platform/esd/ebrains-spack-builds/-/tree/master/packages/py-pynn"
+      "link": "https://gitlab.ebrains.eu/ri/tech-hub/platform/esd/ebrains-spack-builds/-/tree/master/repos/spack_repo/ebrains/packages/py_pynn"
     },
     "kg": {
       "link": "https://search.kg.ebrains.eu/instances/45ee3031-f964-4679-a466-f4a162b2edf9"
+    },
+    "hal": {
+      "link": "https://hal.science/hal-03330164"
     },
     "ebrains": {
       "link": "https://ebrains.eu/data-tools-services/tools/pynn"
@@ -94,10 +97,13 @@
       "link": "https://coveralls.io/github/NeuralEnsemble/python-neo?branch=master"
     },
     "spack": {
-      "link": "https://gitlab.ebrains.eu/ri/tech-hub/platform/esd/ebrains-spack-builds/-/blob/master/packages/py-neo"
+      "link": "https://gitlab.ebrains.eu/ri/tech-hub/platform/esd/ebrains-spack-builds/-/tree/master/repos/spack_repo/ebrains/packages/py_neo"
     },
     "kg": {
       "link": "https://search.kg.ebrains.eu/instances/7e1120da-f47e-4f37-98f3-943577ff5680"
+    },
+    "hal": {
+      "link": "https://hal.science/hal-04930650"
     },
     "ebrains": {
       "link": "https://ebrains.eu/data-tools-services/tools/neo"
@@ -153,7 +159,7 @@
       }
     ],
     "spack": {
-      "link": "https://gitlab.ebrains.eu/ri/tech-hub/platform/esd/ebrains-spack-builds/-/tree/master/packages/py-quantities"
+      "link": "https://gitlab.ebrains.eu/ri/tech-hub/platform/esd/ebrains-spack-builds/-/tree/master/repos/spack_repo/ebrains/packages/py_quantities"
     },
     "kg": {
       "link": "https://search.kg.ebrains.eu/instances/f20d07f5-bffd-40b7-a088-1638ba282f3c"
@@ -189,11 +195,14 @@
     "kg": {
       "link": "https://search.kg.ebrains.eu/instances/a322edef-8b53-48aa-9798-168355b40f5b"
     },
+    "hal": {
+      "link": "https://hal.science/hal-04942684"
+    },
     "ebrains": {
       "link": "https://ebrains.eu/data-tools-services/tools/fairgraph"
     },
     "spack": {
-      "link": "https://gitlab.ebrains.eu/ri/tech-hub/platform/esd/ebrains-spack-builds/-/tree/master/packages/py-fairgraph"
+      "link": "https://gitlab.ebrains.eu/ri/tech-hub/platform/esd/ebrains-spack-builds/-/tree/master/repos/spack_repo/ebrains/packages/py_fairgraph"
     }
   },
   {
@@ -203,15 +212,14 @@
     "status": "active",
     "latest_version": "dynamic",
     "codeRepository": {
-      "primary": "https://github.com/HumanBrainProject/hbp-neuromorphic-client/",
-      "mirror": "https://gitlab.ebrains.eu/neuromorphic/python-client"
+      "primary": "https://gitlab.ebrains.eu/neuromorphic/python-client"
     },
     "documentation": {
       "link": "https://electronicvisions.github.io/hbp-sp9-guidebook/"
     },
     "download": {
-      "badge": "https://badge.fury.io/py/hbp-neuromorphic-platform.svg",
-      "link": "https://pypi.org/project/hbp-neuromorphic-platform/"
+      "badge": "https://badge.fury.io/py/ebrains-neuromorphic-platform.svg",
+      "link": "https://pypi.org/project/ebrains-neuromorphic-platform/"
     },
     "ci": [
       {
@@ -220,7 +228,7 @@
       }
     ],
     "spack": {
-      "link": "https://gitlab.ebrains.eu/ri/tech-hub/platform/esd/ebrains-spack-builds/-/tree/master/packages/py-hbp-neuromorphic-platform?ref_type=heads"
+      "link": "https://gitlab.ebrains.eu/ri/tech-hub/platform/esd/ebrains-spack-builds/-/tree/master/repos/spack_repo/ebrains/packages/py_hbp_neuromorphic_platform"
     },
     "kg": {
       "link": "https://search.kg.ebrains.eu/instances/5fa0c62d-4be5-4576-b723-8d96591196f3"
@@ -253,7 +261,7 @@
   {
     "name": "EBRAINS Storage client",
     "summary": "Python client for reading and writing files on EBRAINS Collaboratory Drive and Bucket (object) storage.",
-    "description": "ebrains-drive provides a unified Python interface to the two main storage systems in the EBRAINS research infrastructure: the *Collaboratory Drive*, a Seafile-based file storage system for collaborative working, and *Buckets*, an object storage service backed by the EBRAINS data-proxy.\n\nThe library also supports accessing public buckets without authentication. It is used by researchers and platform services within the EBRAINS ecosystem who need programmatic, scriptable access to shared data storage from Python code or Jupyter notebooks.",
+    "description": "ebrains-storage provides a unified Python interface to the two main storage systems in the EBRAINS research infrastructure: the *Collaboratory Drive*, a Seafile-based file storage system for collaborative working, and *Buckets*, an object storage service backed by the EBRAINS data-proxy.\n\nThe library also supports accessing public buckets without authentication. It is used by researchers and platform services within the EBRAINS ecosystem who need programmatic, scriptable access to shared data storage from Python code or Jupyter notebooks.",
     "status": "active",
     "latest_version": "dynamic",
     "codeRepository": {
@@ -401,6 +409,9 @@
     "kg": {
       "link": "https://search.kg.ebrains.eu/instances/49864d1b-df9e-44c9-93c0-5d23a1f6017e"
     },
+    "hal": {
+      "link": "https://hal.science/hal-03330213"
+    },
     "tc": {
       "link": "https://wiki.ebrains.eu/bin/view/Collabs/technical-coordination/EBRAINS%20components/Neo-Viewer/"
     }
@@ -432,7 +443,7 @@
       "link": "https://coveralls.io/github/openMetadataInitiative/openMINDS_Python?branch=pipeline"
     },
     "spack": {
-      "link": "https://gitlab.ebrains.eu/ri/tech-hub/platform/esd/ebrains-spack-builds/-/tree/master/packages/py-openminds"
+      "link": "https://gitlab.ebrains.eu/ri/tech-hub/platform/esd/ebrains-spack-builds/-/tree/master/repos/spack_repo/ebrains/packages/py_openminds"
     },
     "kg": {
       "link": "https://search.kg.ebrains.eu/instances/d7cce0fc-1e77-4e0f-825b-d17b8a8f77a7"
@@ -611,7 +622,7 @@
   {
     "name": "hbp-archive",
     "summary": "High-level Python API for accessing archival storage from the Human Brain Project at CSCS.",
-    "description": "The Human Brain Project generated large volumes of simulation and experimental data stored in the CSCS archival system. *hbp-archive* provided a simple Python interface — wrapping the underlying storage API — that allowed researchers to list, download, read, and manage files in HBP project containers without writing low-level storage calls directly.\n\nThe library offered classes for public and authenticated containers, project-level organisation, and bulk operations. The repository is now archived (January 2026) and the underlying storage is no longer accessible via this package; users working with EBRAINS data should use the successor `ebrains-drive <https://pypi.org/project/ebrains-drive/>`_ library instead.",
+    "description": "The Human Brain Project generated large volumes of simulation and experimental data stored in the CSCS archival system. *hbp-archive* provided a simple Python interface — wrapping the underlying storage API — that allowed researchers to list, download, read, and manage files in HBP project containers without writing low-level storage calls directly.\n\nThe library offered classes for public and authenticated containers, project-level organisation, and bulk operations. The repository is now archived (January 2026) and the underlying storage is no longer accessible via this package; users working with EBRAINS data should use the successor `ebrains-storage <https://pypi.org/project/ebrains-storage/>`_ library instead.",
     "status": "inactive",
     "latest_version": "dynamic",
     "codeRepository": {

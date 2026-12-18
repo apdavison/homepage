@@ -18,6 +18,7 @@ Education
 | 1995  B.A. (Hons) Physics. University of Cambridge.
 | 1996  M.Sc. Medical Physics and Clinical Engineering. University of Sheffield.
 | 2001  Ph.D. Computational Neuroscience. University of Cambridge.
+| 2026  Habilitation à diriger des recherches (HDR). Université Paris-Saclay.
 
 Academic Positions
 ==================

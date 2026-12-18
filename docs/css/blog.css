@@ -188,6 +188,11 @@ h3 {
   margin-bottom: 1.5rem;
 }
 
+/* the name at the top of the CV has the same section level as its sub-headings */
+#andrew-p-davison > h3 {
+  font-size: 2.25rem;
+}
+
 ul.publications {
 	list-style: none;
 }
